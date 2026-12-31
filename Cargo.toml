@@ -1,0 +1,18 @@
+[package]
+name = "sentinel-watch"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency real-time Linux network, port & process anomaly monitor written in pure Rust."
+authors = ["YashrajMiyatra"]
+license = "MIT"
+keywords = ["security", "linux", "monitoring", "procfs", "cli"]
+categories = ["command-line-utilities", "development-tools::debugging"]
+
+[[bin]]
+name = "sentinel-watch"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
